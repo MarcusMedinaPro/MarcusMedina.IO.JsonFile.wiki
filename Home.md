@@ -17,6 +17,10 @@ dotnet add package MarcusMedina.IO.JsonFile
 - **New to C#?** A clean example of what "hide the plumbing behind a class" actually looks like in practice — save/load an object in two lines, no serialization details to learn first.
 - **Professional?** Lightweight config/state persistence for CLI tools, prototypes, and small apps where spinning up a database is overkill.
 
+## Pages
+- [[Getting Started]]
+- [[API Reference]]
+
 ## Quick Example
 
 ```csharp
