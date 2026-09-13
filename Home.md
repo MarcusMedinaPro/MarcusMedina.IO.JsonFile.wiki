@@ -19,7 +19,8 @@ dotnet add package MarcusMedina.IO.JsonFile
 
 ## Pages
 - [[Getting Started]]
-- [[API Reference]]
+- [[API Overview]]
+- [[Advanced Usage]]
 
 ## Quick Example
 
